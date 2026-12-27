@@ -17,7 +17,6 @@ Registro público de mi estudio para trabajar como Junior Data Engineer y, a lar
 | 6 | Sistemas distribuidos y procesamiento avanzado | Pendiente |
 | 7 | Machine Learning Engineering y MLOps | Pendiente |
 
-Al completar las fases 0 a 4 empiezo a postular. El plan completo está en [ROADMAP.md](ROADMAP.md).
 
 ## Qué hay en el repositorio
 
